@@ -10,11 +10,13 @@ package tutorialcolab1dam;
  */
 public class TutorialColab1DAM {
 
-    /**
-     * @param args the command line arguments
-     */
     public static void main(String[] args) {
-        // TODO code application logic here
+        
+        PersonaJuanPedro persona = new PersonaJuanPedro("Juan Pedro Garcia Perez", 25, "Granada");
+
+        System.out.println("Codigo completado por " + persona.getNombre()
+                + " - Edad: " + persona.getEdad()
+                + " - Ciudad: " + persona.getCiudad());
     }
     
 }
